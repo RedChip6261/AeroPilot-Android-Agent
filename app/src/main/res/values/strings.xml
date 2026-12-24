@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AeroPilot</string>
+    <string name="tile_label">AeroPilot</string>
+    <string name="accessibility_service_label">AeroPilot Controls</string>
+    <string name="accessibility_service_desc">Lets AeroPilot read on-screen controls, draw guide overlays, and perform taps, swipes, and typing when you start a session.</string>
+</resources>
